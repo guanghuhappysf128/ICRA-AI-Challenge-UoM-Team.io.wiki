@@ -84,4 +84,4 @@ It will also be beneficial if you have:
 
 We are open for suggestion about any other roles we might have overlooked and you think it is beneficial for yourself and the team.
 
-Thanks for your time, and click this [link](https://docs.google.com/forms/d/1DCl39fzL0NwezTiywVrG-G8NDH7bL2iG_QTtgsMNuJo/edit?ts=5d4005b1) to submit a form for apply a position if you are interested in join us.
+# Thanks for you time:)
