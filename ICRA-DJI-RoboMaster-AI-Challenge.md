@@ -8,4 +8,4 @@ ICRA’s RoboMaster challenge asks teams to use the same hardware to build one o
 
 Teams purchase hardware from RoboMaster and code their own autonomous systems. After signing up, teams must submit photos, videos, and documentation that track their progress. Teams that demonstrate their ability to design fully functioning and autonomous rover units will qualify for the competition. 
 
-
+![The competition field floor-plan](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/op-view-Challenge-Field.png)
