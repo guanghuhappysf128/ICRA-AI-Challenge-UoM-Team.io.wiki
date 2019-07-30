@@ -10,3 +10,6 @@ Teams purchase hardware from RoboMaster and code their own autonomous systems. A
 
 ![The competition field floor-plan](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/op-view-Challenge-Field.png)
 Figure 1: Floor-plan of the Competition Field (in millimeters)
+
+![Showcase of the actual match](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/match.JPG)
+Figure 2: Showcase of one match in ICRA 2019
