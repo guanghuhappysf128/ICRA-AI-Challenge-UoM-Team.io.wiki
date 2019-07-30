@@ -1,1 +1,1 @@
-1111111111111111
+2019 Competition Rules
