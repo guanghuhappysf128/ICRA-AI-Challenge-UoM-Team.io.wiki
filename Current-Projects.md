@@ -6,7 +6,7 @@ The aim for this project is to find the best methods to identify the target in t
 
 In the first stage, you will get the opportunity to try several light ML algorithm to identify the target area from the picture. Then, you can explore more on the project, such as get the distance directly by learning methods, or adding image tracking, etc.
 
-This project is under the umbrella of the international ICRA Dji AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
+This project is under the umbrella of the international ICRA DJI AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
 
 
 Expected Background: experience with Linux, programming skills in C++, willingness to explore and implement image processing algorithms
@@ -17,7 +17,7 @@ Preferred background: experiences in ROS (Robot Operating System), and experienc
 
 The aim for this project is finding the best SLAM (Simultaneous localization and mapping) methods to navigate robots in a plane with both static and dynamic obstacles. The main data source is retrieved from a 2D RP lidar in real time, and the robots are equipped with mecanum wheels. Mecanum wheels allow the robot to gain momentum towards any direction instantly, which implemented on many autonomous unmanned vehicles. To be specific, this project contains four parts, SLAM mapping, localization, global path planning and local motion planning. We are looking for students who can implement some state of the art algorithm on localization and local motion planning to join the project.
 
-This project is under the umbrella of the international ICRA Dji AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
+This project is under the umbrella of the international ICRA DJI AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
 
 
 Expected Background: experience with Linux, programming skills, experiences in C++, willingness to explore localization and navigation (SLAM) algorithm and ROS
@@ -30,7 +30,7 @@ The aim for this project is finding the best way to design autonomous agents for
 
 In this project, students are required to identify basic behaviors of our autonomous robot for the competition, and implement different algorithms on achieving those behaviors. In addition, they need to design experiments to test the performance of those implementations in order to select the best behaviors for the next stage. Coding reading and heavy coding in C++ are expected.
 
-This project is under the umbrella of the international ICRA Dji AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
+This project is under the umbrella of the international ICRA DJI AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
 
 
 Expected Background: experience with Linux, programming skills, experiences in C++, willingness to explore first-person real-time agent design and ROS, basic knowledge about autonomy
@@ -41,7 +41,7 @@ Preferred background: experiences in ROS (Robot Operating System), experiences i
 
 The aim for this project is to build a simulation environment for ICRA AI Challenge with Unity or Unity 3D. The main functions for the robot is expected to be implemented in the simulation environment, such as moving with dynamic state (velocity), shooting projectile, detecting projectile hitting, 2-D lidar and camera. The implementation should follow the same protocols as in ROS.
 
-This project is under the umbrella of the international ICRA Dji AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition.
+This project is under the umbrella of the international ICRA DJI AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition.
 
 Expected Background: experience with Linux, programming skills, experiences in C++, willingness to explore ROS and Unity
 
@@ -53,7 +53,7 @@ Preferred background: experiences in ROS (Robot Operating System), experiences i
 
 The aim for this project is finding the best way to design autonomous agents for the challenge. The basic aspects of the environment are continuous, dynamic, partially observable and adversarial. The challenge involves two teams competing in real time. Such setting makes modeling and design of agents a challenging task. You are required to use designed behavior to design a decision making system works in the simulation environment. 
 
-This project is under the umbrella of the international ICRA Dji AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
+This project is under the umbrella of the international ICRA DJI AI Challenge. The solutions would be compared with current solution on the robot. Any advance solution would be implemented and deployed into the robot, which is planned to compete in ICRA 2020. ICRA is the main conference on robotics and automation, with the participation world leading experts in academia and industry. Attendance to the competition is not compulsory for all the members of the team. You will receive a certificate if your code makes to the competition. 
 
 
 Expected Background: experience with Linux, programming skills, experiences in C++, willingness to explore first-person real-time agent design and ROS, basic knowledge about autonomy
