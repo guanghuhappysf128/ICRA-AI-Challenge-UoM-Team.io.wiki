@@ -1,6 +1,8 @@
 The code base for this project is written in C++ as language, in ROS as platform, and in Linux as Operating System.
 
-For the students who are going to select MIT computing projects, please fill in the form [here](https://docs.google.com/a/student.unimelb.edu.au/forms/d/1DCl39fzL0NwezTiywVrG-G8NDH7bL2iG_QTtgsMNuJo/edit?usp=slack&ts=5d4005b1). In addition, We are reciting for volunteers as well. Please read through the following roles (positions):
+For the students who are going to select MIT computing projects, please fill in the form [here](https://docs.google.com/a/student.unimelb.edu.au/forms/d/1DCl39fzL0NwezTiywVrG-G8NDH7bL2iG_QTtgsMNuJo/edit?usp=slack&ts=5d4005b1) directly, the project descriptions are in [Current Projects Page](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Current-Projects/) and also advertised in MIT project list. 
+
+In addition, We are reciting for other team members volunteers as well. Please read through the following roles (positions). And if you are interested in any of those roles, please fill in the above form as well.
 
 ### Image Processing & Computer Vision Developer
 
