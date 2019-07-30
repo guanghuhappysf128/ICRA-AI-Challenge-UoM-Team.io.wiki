@@ -2,7 +2,7 @@ Welcome to the ICRA-AI-Challenge-UoM-Team.io wiki! This wiki is used to advertis
 
 ## [About the Challenge](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Challenge/)
 
-## [About the Team](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Team/)
+## [About the Team](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Team-Ausdroid/)
 
 ## [People](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/People/)
 
