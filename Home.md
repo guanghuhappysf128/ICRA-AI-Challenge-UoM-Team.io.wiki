@@ -11,3 +11,8 @@ Welcome to the ICRA-AI-Challenge-UoM-Team.io wiki! This wiki is used to advertis
 ## [Join Us](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Join-Us/)
 
 ## [Contact Us](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Contact-Us/)
+
+
+![Robot 1]()|  | ![Robot2]
+--- | --- | ---
+
