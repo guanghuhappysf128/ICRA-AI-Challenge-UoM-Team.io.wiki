@@ -1,4 +1,4 @@
-The code base for this project is written in C++ as language, in ROS as platform, and in Linux as Operating System.
+The code base for this project is written in C++ as language, in ROS as platform, and in Linux as Operating System. And ICRA 2020 is going to be held in Paris, France.
 
 For the students who are going to select MIT computing projects, please fill in the form [here](https://docs.google.com/a/student.unimelb.edu.au/forms/d/1DCl39fzL0NwezTiywVrG-G8NDH7bL2iG_QTtgsMNuJo/edit?usp=slack&ts=5d4005b1) directly, the project descriptions are in [Current Projects Page](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Current-Projects/) and also advertised in MIT project list. 
 
