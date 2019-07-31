@@ -13,6 +13,6 @@ Welcome to the ICRA-AI-Challenge-UoM-Team.io wiki! This wiki is used to advertis
 ## [Contact Us](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/wiki/Contact-Us/)
 
 
-![Robot 1](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/robot1.JPG)|  | ![Robot2](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/robot2.JPG)
+![Robot 1](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/robot1.JPG)| ![Robots](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Robots.JPG)  | ![Robot2](https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/robot2.JPG)
 --- | --- | ---
 
