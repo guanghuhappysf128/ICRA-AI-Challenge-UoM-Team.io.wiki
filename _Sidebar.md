@@ -3,3 +3,7 @@
 [ROS wiki](http://wiki.ros.org/)
 
 [RoboMaster official cite](https://www.robomaster.com/en-US)
+
+[RoboRTS code base](https://github.com/RoboMaster/RoboRTS)
+
+[Firmware code base](https://github.com/RoboMaster/RoboRTS-Firmware)
