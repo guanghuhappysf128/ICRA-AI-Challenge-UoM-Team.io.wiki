@@ -9,3 +9,9 @@ Vice Team Leader and coordinator on hardware:
 *Mr Yangmengfei (Murphy) Xu*
 * Address: Space Lab, Level 3, Mechanical Building, Grattan Street, Parkville, 3010, VIC Australia
 * E-mail: y.xu100@student.unimelb.edu.au
+
+*Facebook Page*
+* [https://www.facebook.com/AusdroidUnimelb/](https://www.facebook.com/AusdroidUnimelb/)
+
+*Instagram*
+* [https://www.instagram.com/ausdroid_unimelb/](https://www.instagram.com/ausdroid_unimelb/)
