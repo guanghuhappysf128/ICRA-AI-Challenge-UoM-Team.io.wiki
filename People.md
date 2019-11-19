@@ -134,7 +134,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Boheng Luan, Vice Technical Leader (2017-2018) - Currently  </td>
+        <td width=90%; style="text-align:center"> Boheng Luan, Team Co-Foudner and Technical Leader (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
@@ -144,7 +144,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Tianyu Cui, Team Founder and Team Manager (2017-2018) - Currently Hardware Engineer at Huawei (Shenzhen, China)</td>
+        <td width=90%; style="text-align:center"> Tianyu Cui, Team Co-Founder and Team Manager (2017-2018) - Currently Hardware Engineer at Huawei (Shenzhen, China)</td>
    </tr>
 
 <tr>
