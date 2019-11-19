@@ -79,12 +79,12 @@
 <table frame=void>
    <tr>
         <td width=13%><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td style="text-align:center"> Yanshan Liu, Vice Technical Leader (2017-2019) - Currently  </td>
+        <td> Yanshan Liu, Vice Technical Leader (2017-2019) - Currently  </td>
    </tr>
 
    <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td style="text-align:center"> Haiyue Li, Team Member (2018-2019) - Currently  </td>
+        <td> Haiyue Li, Team Member (2018-2019) - Currently  </td>
    </tr>
 
    <tr>
@@ -99,90 +99,90 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Qingxin Zhang, Team Member (2018-2019) - Currently  </td>
+        <td> Qingxin Zhang, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Yue Yang, Team Member (2018-2019) - Currently  </td>
+        <td> Yue Yang, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Yusheng Huo, Team Member (2018-2019) - Currently  </td>
+        <td> Yusheng Huo, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Yue Li, Team Member (2018-2019) - Currently  </td>
+        <td> Yue Li, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Zihang Su, Team Member (2018-2019) - Currently  </td>
+        <td> Zihang Su, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Nian Li, Team Member (2018-2019) - Currently  </td>
+        <td> Nian Li, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Ce Zhang, Team Member (2018-2019) - Currently  </td>
+        <td> Ce Zhang, Team Member (2018-2019) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Boheng Luan, Team Co-Foudner and Technical Leader (2017-2018) - Currently  </td>
+        <td> Boheng Luan, Team Co-Foudner and Technical Leader (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Qi Yuan, Vice Technical Leader (2017-2018) - Currently  </td>
+        <td> Qi Yuan, Vice Technical Leader (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Tianyu.jpg" /></td>
-        <td width=90%; style="text-align:center"> Tianyu Cui, Team Co-Founder and Team Manager (2017-2018) - Currently Hardware Engineer at Huawei (Shenzhen, China)</td>
+        <td> Tianyu Cui, Team Co-Founder and Team Manager (2017-2018) - Currently Hardware Engineer at Huawei (Shenzhen, China)</td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Yudi Ren, Team Member (2017-2018) - Currently  </td>
+        <td> Yudi Ren, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Mingran Li, Team Member (2017-2018) - Currently  </td>
+        <td> Mingran Li, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Shukai Ma, Team Member (2017-2018) - Currently  </td>
+        <td> Shukai Ma, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Jianxing Ma, Team Member (2017-2018) - Currently  </td>
+        <td> Jianxing Ma, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Jin Weng, Team Co-Founder (2017-2018) - Currently  </td>
+        <td> Jin Weng, Team Co-Founder (2017-2018) - Currently  </td>
    </tr>
 
 
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Fan Li, Team Member (2017-2018) - Currently  </td>
+        <td> Fan Li, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Zhijie Chen, Team Member (2017-2018) - Currently  </td>
+        <td> Zhijie Chen, Team Member (2017-2018) - Currently  </td>
    </tr>
 
 </table>
