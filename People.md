@@ -38,7 +38,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <width=80%;> Xin Zhang, Vice Technical Leader (Software)</td>
+        <td width=80%> Xin Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
         <td>Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
@@ -51,7 +51,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=80%;> Ruihan Zhang, Vice Technical Leader (Software)</td>
+        <td width=80%> Ruihan Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
         <td>Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
