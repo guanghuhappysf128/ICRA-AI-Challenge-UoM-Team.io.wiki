@@ -78,13 +78,13 @@
 ## Alumni
 <table frame=void>
    <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
+        <td width=20%><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
         <td width=87%; style="text-align:center"> Yanshan Liu, Vice Technical Leader (2017-2019) - Currently  </td>
    </tr>
 
    <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=90%; style="text-align:center"> Haiyue Li, Team Member (2018-2019) - Currently  </td>
+        <td; style="text-align:center"> Haiyue Li, Team Member (2018-2019) - Currently  </td>
    </tr>
 
    <tr>
