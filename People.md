@@ -4,7 +4,7 @@
 <table frame=void>
    <tr>
         <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang.jpg" /></td>
-        <td width=85%; style="text-align:center"> Guang Hu, Team Director and Technical Leader of Software Development Group</td>
+        <td width=85%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
         <td width=85% style="text-align:center"> Currently a Master of Philosophy candidate in Departement of IT, The University of Melbourne</td>
