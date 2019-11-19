@@ -7,10 +7,10 @@
         <td width=80%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td width=80% style="text-align:center"> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
+        <td> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
    </tr>
    <tr>
-        <td width=80% style="text-align:center">Contact: ghu1@student.unimelb.edu.au</td>
+        <td>Contact: ghu1@student.unimelb.edu.au</td>
    </tr>
 </table>
 
@@ -38,10 +38,10 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Xin Zhang, Vice Technical Leader (Software)</td>
+        <width=80%;> Xin Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center">Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
+        <td>Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
    </tr>
 
 </table>
@@ -51,10 +51,10 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Ruihan Zhang, Vice Technical Leader (Software)</td>
+        <td width=80%;> Ruihan Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center">Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
+        <td>Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
    </tr>
 
 </table>
@@ -65,10 +65,10 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Jianyang Xin, Vice Technical Leader (Hardware)</td>
+        <td width=80%;> Jianyang Xin, Vice Technical Leader (Hardware)</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center"> Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne.</td>
+        <td> Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne.</td>
    </tr>
 
 </table>
