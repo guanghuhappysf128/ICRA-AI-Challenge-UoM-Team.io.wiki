@@ -21,13 +21,13 @@
 <table frame=void>
    <tr>
         <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Murphy.jpg" /></td>
-        <td width=85%; style="text-align:center"> Yangmengfei Xu, Technical Leader (Hardware), Team Manager and Team Founder</td>
+        <td width=85%> Yangmengfei Xu, Technical Leader (Hardware), Team Manager and Team Founder</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center">Currently a Mphil candidate in Human Robotics Lab, The University of Melbourne.</td>
+        <td>Currently a Mphil candidate in Human Robotics Lab, The University of Melbourne.</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center">Contact: yangmengfeix@student.unimelb.edu.au</td>
+        <td>Contact: yangmengfeix@student.unimelb.edu.au</td>
    </tr>
 
 </table>
