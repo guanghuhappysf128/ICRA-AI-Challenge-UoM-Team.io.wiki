@@ -7,10 +7,10 @@
         <td width=80%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center"> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
+        <td width=80% style="text-align:center"> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
    </tr>
    <tr>
-        <td width=85% style="text-align:center">Contact: ghu1@student.unimelb.edu.au</td>
+        <td width=80% style="text-align:center">Contact: ghu1@student.unimelb.edu.au</td>
    </tr>
 </table>
 
