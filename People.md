@@ -180,5 +180,10 @@
         <td width=90%; style="text-align:center"> Fan Li, Team Member (2017-2018) - Currently  </td>
    </tr>
 
+<tr>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
+        <td width=90%; style="text-align:center"> Zhijie Chen, Team Member (2017-2018) - Currently  </td>
+   </tr>
+
 </table>
 
