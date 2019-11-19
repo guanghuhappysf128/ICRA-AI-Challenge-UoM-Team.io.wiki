@@ -3,8 +3,8 @@
 <!--------------------------------------Guang Hu--------------------------------------------------------------->
 <table frame=void>
    <tr>
-        <td rowspan=3><img width:100% src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang.jpg" /></td>
-        <td width=85%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
+        <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang.jpg" /></td>
+        <td width=80%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
         <td width=85% style="text-align:center"> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
