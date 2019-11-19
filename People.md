@@ -38,7 +38,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Xin Zhang, Vice Technical Leader of Software Development Group</td>
+        <td width=85%; style="text-align:center"> Xin Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
         <td width=85% style="text-align:center">Currently a Doctor of Philosophy candidate in Department of IT, The University of Melbourne.</td>
@@ -51,7 +51,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Ruihan Zhang, Vice Technical Leader of Software Development Group</td>
+        <td width=85%; style="text-align:center"> Ruihan Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
         <td width=85% style="text-align:center">Currently a Doctor of Philosophy candidate in Department of IT, The University of Melbourne.</td>
@@ -65,7 +65,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg" /></td>
-        <td width=85%; style="text-align:center"> Jianyang Xin, Vice Technical Leader of Hardware Development Group</td>
+        <td width=85%; style="text-align:center"> Jianyang Xin, Vice Technical Leader (Hardware)</td>
    </tr>
    <tr>
         <td width=85% style="text-align:center"> Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne.</td>
