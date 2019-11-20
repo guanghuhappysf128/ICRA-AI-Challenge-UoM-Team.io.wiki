@@ -20,7 +20,7 @@
 <!--------------------------------------Yangmengfei Xu----------------------------------------------------------->
 <table frame=void>
    <tr>
-        <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Murphy.jpg"/></td>
+        <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/YMF.jpg"/></td>
         <td width=80%> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a>, Technical Leader (Hardware) and Team Founder</td>
    </tr>
    <tr>
