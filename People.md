@@ -128,7 +128,7 @@
    </tr>
 
 <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Ce.jpg"/></td>
         <td> <a href="https://www.linkedin.com/in/muyang029/">Ce Zhang</a>, Team Member (2018-2019) - Currently <i>Master of Engineering (Mechatronics) student</i> at University of Melbourne (<i>Melbourne, Australia</i>)</td>
    </tr>
 
@@ -138,7 +138,7 @@
    </tr>
 
 <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qi.jpg"/></td>
         <td> Qi Yuan, Vice Technical Leader (2017-2018) - Currently <i> </i> </td>
    </tr>
 
