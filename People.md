@@ -4,7 +4,7 @@
 <table frame=void>
    <tr>
         <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang.jpg"/></td>
-        <td width=80%; style="text-align:center"> Guang Hu, Team Director and Technical Leader (Software)</td>
+        <td width=80%; style="text-align:center"> <a href="https://www.linkedin.com/in/guang-hu-7507b4115/">Guang Hu</a>, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
         <td> Currently a Mphil candidate in Departement of IT, The University of Melbourne</td>
@@ -21,7 +21,7 @@
 <table frame=void>
    <tr>
         <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Murphy.jpg"/></td>
-        <td width=80%> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a> , Technical Leader (Hardware), Team Manager and Team Founder</td>
+        <td width=80%> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a>, Technical Leader (Hardware), Team Manager and Team Founder</td>
    </tr>
    <tr>
         <td> Currently a Mphil candidate in Human Robotics Lab, The University of Melbourne.</td>
