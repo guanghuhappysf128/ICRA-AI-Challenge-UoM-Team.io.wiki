@@ -3,7 +3,7 @@
 <!--------------------------------------Guang Hu--------------------------------------------------------------->
 <table frame=void>
    <tr>
-        <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang.jpg"/></td>
+        <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Guang1.jpg"/></td>
         <td width=80%; style="text-align:center"> <a href="https://www.linkedin.com/in/guang-hu-7507b4115/">Guang Hu</a>, Team Director and Technical Leader (Software)</td>
    </tr>
    <tr>
