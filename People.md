@@ -68,7 +68,7 @@
         <td width=80%;> Jianyang Xin, Vice Technical Leader (Hardware)</td>
    </tr>
    <tr>
-        <td> Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne.</td>
+        <td> Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne</td>
    </tr>
 
 </table>
@@ -114,7 +114,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Yue Li, Team Member (2018-2019) - Currently  </td>
+        <td> Yue Li, Team Member (2018-2019) - Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne</td>
    </tr>
 
 <tr>
