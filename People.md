@@ -139,7 +139,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Tianyu.jpg"/></td>
-        <td> <a href="https://www.linkedin.com/in/tianyu-cui-609793160/">Tianyu Cui</a>, Team Co-Founder and Team Manager (2017-2018) - Currently <i> Hardware Engineer</i> at Huawei (<i> Shenzhen, China</i>)</td>
+        <td> <a href="https://www.linkedin.com/in/tianyu-cui-609793160/">Tianyu Cui</a>, Team Co-Founder and Team Manager (2017-2018) - Currently <i> Hardware Engineer</i> at Huawei (<i>Shenzhen, China</i>)</td>
    </tr>
 
 <tr>
