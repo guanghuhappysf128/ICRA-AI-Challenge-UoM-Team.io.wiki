@@ -134,7 +134,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Boheng Luan, Team Co-Founder and Technical Leader (2017-2018) - Currently  </td>
+        <td> Boheng Luan, Team Co-Founder and Technical Leader (2017-2018) - Currently Algorithm Engineer at Tigerobo (Shanghai, China) </td>
    </tr>
 
 <tr>
