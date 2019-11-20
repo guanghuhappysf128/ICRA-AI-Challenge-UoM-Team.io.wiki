@@ -89,7 +89,7 @@
 
    <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Xiancheng Huang, Team Member (2018-2019) - Currently <i> </i> </td>
+        <td> <a href="https://www.linkedin.com/in/xianchen-huang-b683718b/">Xiancheng Huang</a>, Team Member (2018-2019) - Currently <i> </i> </td>
    </tr>
 
    <tr>
