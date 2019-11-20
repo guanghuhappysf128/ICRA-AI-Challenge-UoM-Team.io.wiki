@@ -108,6 +108,11 @@
    </tr>
 
 <tr>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td> Shasha Chen, Team Member (2018-2019) - Currently <i> PhD Candidate</i> in School of Engineering at Deakin University (<i>Geelong, Australia</i>)</td>
+   </tr>
+
+<tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/yue.jpg"/></td>
         <td> Yue Li, Team Member (2018-2019) - Currently <i>Master of Engineering (Mechatronics) student</i> at University of Melbourne (<i>Melbourne, Australia</i>)</td>
    </tr>
