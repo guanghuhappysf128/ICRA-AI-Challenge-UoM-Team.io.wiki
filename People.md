@@ -139,7 +139,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qi.jpg"/></td>
-        <td> Qi Yuan, Vice Technical Leader (2017-2018) - Currently <i>Computer Vision Algorithm Engineer</i> at Horizon Robotics (<i>Shanghai, China</i>) </td>
+        <td> Qi Yuan, Vice Technical Leader (2017-2018) - Currently <i>Computer Vision Algorithm Engineer</i> at Horizon Robotics (<i>Nanjing, China</i>) </td>
    </tr>
 
 <tr>
