@@ -41,7 +41,7 @@
         <td width=80%> Xin Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td> Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
+        <td> Currently a PhD candidate in Department of IT, The University of Melbourne</td>
    </tr>
 
 </table>
@@ -54,7 +54,7 @@
         <td width=80%> Ruihan Zhang, Vice Technical Leader (Software)</td>
    </tr>
    <tr>
-        <td> Currently a PhD candidate in Department of IT, The University of Melbourne.</td>
+        <td> Currently a PhD candidate in Department of IT, The University of Melbourne</td>
    </tr>
 
 </table>
