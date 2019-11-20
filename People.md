@@ -94,7 +94,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Qingxin Zhang, Team Member (2018-2019) - Currently <i> </i> </td>
+        <td> Qingxin Zhang, Team Member (2018-2019) </td>
    </tr>
 
 <tr>
