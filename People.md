@@ -92,11 +92,6 @@
         <td> <a href="https://www.linkedin.com/in/xianchen-huang-b683718b/">Xianchen Huang</a>, Team Member (2018-2019) - Currently <i>Master of IT student</i> at University of Melbourne (<i>Melbourne, Australia</i>) </td>
    </tr>
 
-   <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Shenglan Yu, Team Member (2018-2019) - Currently <i> </i> </td>
-   </tr>
-
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
         <td> Qingxin Zhang, Team Member (2018-2019) - Currently <i> </i> </td>
