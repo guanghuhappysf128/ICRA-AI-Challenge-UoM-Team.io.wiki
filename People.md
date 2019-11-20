@@ -24,7 +24,7 @@
         <td width=80%> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a>, Technical Leader (Hardware) and Team Founder</td>
    </tr>
    <tr>
-        <td> Currently a Mphil candidate in Human Robotics Lab, The University of Melbourne.</td>
+        <td> Currently a Mphil candidate in Human Robotics Lab, The University of Melbourne</td>
    </tr>
    <tr>
         <td>Contact: yangmengfeix@student.unimelb.edu.au</td>
