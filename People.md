@@ -124,7 +124,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Nian.jpg"/></td>
-        <td> <a href="https://www.linkedin.com/in/nian-li-12103015b/">Nian Li</a>, Team Member (2018-2019) - Currently <i> </i> </td>
+        <td> <a href="https://www.linkedin.com/in/nian-li-12103015b/">Nian Li</a>, Team Member (2018-2019) - Currently <i>Gameplay Programmer</i> at Ubisoft (<i>Shanghai, China</i>) </td>
    </tr>
 
 <tr>
