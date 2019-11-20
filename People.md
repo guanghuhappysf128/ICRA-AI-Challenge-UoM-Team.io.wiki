@@ -114,7 +114,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Yue Li, Team Member (2018-2019) - Currently a Master of Engineering (Mechanical) student in Melbourne School of Engineering, The University of Melbourne</td>
+        <td> Yue Li, Team Member (2018-2019) - Currently a Master of Engineering (Mechatronics) student at University of Melbourne</td>
    </tr>
 
 <tr>
@@ -129,7 +129,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Ce Zhang, Team Member (2018-2019) - Currently a Master of Engineering (Mechatronics) student at University of Melbourne  </td>
+        <td> Ce Zhang, Team Member (2018-2019) - Currently a Master of Engineering (Mechatronics) student at University of Melbourne</td>
    </tr>
 
 <tr>
