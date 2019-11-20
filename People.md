@@ -19,9 +19,10 @@
 
 <!--------------------------------------Yangmengfei Xu----------------------------------------------------------->
 <table frame=void>
-   <tr>
+
+  <tr>
         <td rowspan=3><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/YMF.jpg"/></td>
-        <td width=80%> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a>, Technical Leader (Hardware) and Team Founder</td>
+        <td width=80%; style="text-align:center"> <a href="https://www.linkedin.com/in/yangmengfeixu/?locale=en_US">Yangmengfei Xu</a>, Technical Leader (Hardware) and Team Founder</td>
    </tr>
    <tr>
         <td> Currently <i> Mphil candidate </i> in Human Robotics Lab, The University of Melbourne</td>
@@ -29,7 +30,6 @@
    <tr>
         <td>Contact: yangmengfeix@student.unimelb.edu.au</td>
    </tr>
-
 </table>
 
 
