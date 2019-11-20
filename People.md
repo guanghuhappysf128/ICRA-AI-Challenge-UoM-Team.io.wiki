@@ -129,7 +129,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Ce Zhang, Team Member (2018-2019) - Currently a Master of Engineering (Mechatronics) student at University of Melbourne (Melbourne, Australia)</td>
+        <td> Ce Zhang, Team Member (2018-2019) - Currently a <i>Master of Engineering (Mechatronics) student at University of Melbourne (Melbourne, Australia)</i></td>
    </tr>
 
 <tr>
