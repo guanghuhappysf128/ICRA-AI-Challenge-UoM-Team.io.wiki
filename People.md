@@ -109,7 +109,7 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Shasha Chen, Team Member (2018-2019) - Currently <i> PhD Candidate</i> in School of Engineering at Deakin University (<i>Geelong, Australia</i>)</td>
+        <td> <a href="https://www.linkedin.com/in/shashasophiechen/">Shasha Chen</a>, Team Member (2018-2019) - Currently <i> PhD Candidate</i> in School of Engineering at Deakin University (<i>Geelong, Australia</i>)</td>
    </tr>
 
 <tr>
