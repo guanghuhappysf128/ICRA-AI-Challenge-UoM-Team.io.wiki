@@ -148,8 +148,8 @@
    </tr>
 
 <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Yudi Ren, Team Member (2017-2018) - Currently  </td>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Yudi.jpg"/></td>
+        <td> Yudi Ren, Team Member (2017-2018) - Currently Embedded Softerware Engineer at Huawei (Chengdu, China) </td>
    </tr>
 
 <tr>
