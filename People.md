@@ -79,7 +79,7 @@
 <table frame=void>
    <tr>
         <td width=13%><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> <a href="https://www.linkedin.com/in/yanshan-liu-49987bba/">Yanshan Liu</a>, Vice Technical Leader (2017-2019) - Currently <i> </i> </td>
+        <td> <a href="https://www.linkedin.com/in/yanshan-liu-49987bba/">Yanshan Liu</a>, Vice Technical Leader (2017-2019)</td>
    </tr>
 
    <tr>
@@ -99,12 +99,12 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> <a href="">Yue Yang</a>, Team Member (2018-2019) - Currently <i> </i> </td>
+        <td> <a href="">Yue Yang</a>, Team Member (2018-2019)</td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> <a href="">Yusheng Huo</a>, Team Member (2018-2019) - Currently <i> </i> </td>
+        <td> <a href="">Yusheng Huo</a>, Team Member (2018-2019)</td>
    </tr>
 
 <tr>
