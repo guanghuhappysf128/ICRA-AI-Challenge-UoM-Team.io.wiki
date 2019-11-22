@@ -153,7 +153,7 @@
    </tr>
 
 <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Mingran.jpg"/></td>
         <td> <a href="">Mingran Li</a>, Team Member (2017-2018) - Currently <i> Java Engineer </i> at Genshuixue (<i>Beijing, China</i>)</td>
    </tr>
 
