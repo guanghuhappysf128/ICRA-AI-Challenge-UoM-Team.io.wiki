@@ -154,12 +154,12 @@
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> Mingran Li, Team Member (2017-2018) - Currently <i> </i> </td>
+        <td> <a href="">Mingran Li</a>, Team Member (2017-2018) - Currently <i> Java Engineer </i> at Genshuixue (<i>Beijing, China</i>)</td>
    </tr>
 
 <tr>
         <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td> <a href="https://www.linkedin.com/in/shukai-ma-08a27b140/">Shukai Ma</a>, Team Member (2017-2018) - Currently <i> </i> </td>
+        <td> <a href="">Shukai Ma</a>, Team Member (2017-2018) - Currently <i> </i> </td>
    </tr>
 
 <tr>
