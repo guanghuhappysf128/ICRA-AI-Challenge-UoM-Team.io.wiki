@@ -75,6 +75,19 @@
 
 
 
+<!--------------------------------------Qian Xu--------------------------------------------------------------->
+<table frame=void>
+   <tr>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td width=80%> <a href="">Qian Xu</a>, Embedded Software Developer</td>
+   </tr>
+   <tr>
+        <td> Currently <i> Master of Engineering (Electrical and Electronics) student </i> in Melbourne School of Engineering, The University of Melbourne</td>
+   </tr>
+
+</table>
+
+
 ## Alumni
 <table frame=void>
    <tr>
