@@ -79,7 +79,7 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qian.jpg"/></td>
-        <td width=80%> <a href="">Qian Xu</a>, Team Member (Embedded Developer)</td>
+        <td width=80%> <a href="https://www.linkedin.com/in/xu-qian-b04540198">Qian Xu</a>, Team Member (Embedded Developer)</td>
    </tr>
    <tr>
         <td> Currently <i> Master of Engineering (Electrical and Electronics) student </i> in Melbourne School of Engineering, The University of Melbourne</td>
