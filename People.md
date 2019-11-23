@@ -78,7 +78,7 @@
 <!--------------------------------------Qian Xu--------------------------------------------------------------->
 <table frame=void>
    <tr>
-        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qian.jpg"/></td>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qian1.jpg"/></td>
         <td width=80%> <a href="">Qian Xu</a>, Team Member (Embedded Developer)</td>
    </tr>
    <tr>
