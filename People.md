@@ -78,7 +78,7 @@
 <!--------------------------------------Qian Xu--------------------------------------------------------------->
 <table frame=void>
    <tr>
-        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Qian.jpg"/></td>
         <td width=80%> <a href="">Qian Xu</a>, Team Member (Embedded Developer)</td>
    </tr>
    <tr>
@@ -131,7 +131,7 @@
    </tr>
 
 <tr>
-        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Zihang.jpg"/></td>
         <td> <a href="https://www.linkedin.com/in/zihang-su-1131b2120/">Zihang Su</a>, Team Member (2018-2019) - Currently <i> PhD Candidate</i> in Deparment of IT at University of Melbourne (<i>Melbourne, Australia</i>)</td>
    </tr>
 
