@@ -78,13 +78,27 @@
 <table frame=void>
    <tr>
         <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
-        <td width=80%> <a href=" https://au.linkedin.com/in/fujia-zhou-0a6386133">Fujia Zhou</a>, Treasurer</td>
+        <td width=80%> <a href="https://au.linkedin.com/in/fujia-zhou-0a6386133">Fujia Zhou</a>, Treasurer</td>
    </tr>
    <tr>
         <td> Currently <i> Master of Information Technology student</i> in Melbourne School of Engineering, The University of Melbourne</td>
    </tr>
 
 </table>
+
+
+<!--------------------------------------Ningjing Wang--------------------------------------------------------------->
+<table frame=void>
+   <tr>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Mia.jpg"/></td>
+        <td width=80%> <a href="https://www.linkedin.com/in/ningjing-wang-4103aa140">Ningjing Wang</a>, Secretary</td>
+   </tr>
+   <tr>
+        <td> Currently <i> Master of Information Technology student</i> in Melbourne School of Engineering, The University of Melbourne</td>
+   </tr>
+
+</table>
+
 
 <!--------------------------------------Qian Xu--------------------------------------------------------------->
 <table frame=void>
