@@ -74,6 +74,17 @@
 </table>
 
 
+<!--------------------------------------Fujia Zhou--------------------------------------------------------------->
+<table frame=void>
+   <tr>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/nophoto.jpg"/></td>
+        <td width=80%> <a href=" https://au.linkedin.com/in/fujia-zhou-0a6386133">Fujia Zhou</a>, Treasurer</td>
+   </tr>
+   <tr>
+        <td> Currently <i> Master of Information Technology student</i> in Melbourne School of Engineering, The University of Melbourne</td>
+   </tr>
+
+</table>
 
 <!--------------------------------------Qian Xu--------------------------------------------------------------->
 <table frame=void>
@@ -82,7 +93,7 @@
         <td width=80%> <a href="https://www.linkedin.com/in/xu-qian-b04540198">Qian Xu</a>, Team Member (Embedded Developer)</td>
    </tr>
    <tr>
-        <td> Currently <i> Master of Engineering (Electrical and Electronics) student </i> in Melbourne School of Engineering, The University of Melbourne</td>
+        <td> Currently <i> Master of Engineering (Electrical and Electronics) student</i> in Melbourne School of Engineering, The University of Melbourne</td>
    </tr>
 
 </table>
