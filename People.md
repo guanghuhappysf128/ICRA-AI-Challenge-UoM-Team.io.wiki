@@ -100,6 +100,18 @@
 </table>
 
 
+<!--------------------------------------Zhiming Gu--------------------------------------------------------------->
+<table frame=void>
+   <tr>
+        <td rowspan=2><img src="https://github.com/guanghuhappysf128/ICRA-AI-Challenge-UoM-Team.io/blob/master/Images/Jeremy.jpg"/></td>
+        <td width=80%> <a href="https://www.linkedin.com/in/jeremy-zhiming-gu-87005597">Zhiming Gu</a>, Organization Officer</td>
+   </tr>
+   <tr>
+        <td> Currently <i> Master of Information Systems student</i> in Melbourne School of Engineering, The University of Melbourne</td>
+   </tr>
+
+</table>
+
 <!--------------------------------------Qian Xu--------------------------------------------------------------->
 <table frame=void>
    <tr>
